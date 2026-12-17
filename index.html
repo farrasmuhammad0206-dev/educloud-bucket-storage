@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduCloud Bucket Storage</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<aside id="side"><h1>EduCloud<small>Bucket Storage</small></h1><button class="primary admin" data-act="newBucket">Buat bucket</button><nav id="nav"></nav><div id="usage"></div></aside>
+<div id="wrap">
+<header><button id="menu" data-act="menu" aria-label="Menu">☰</button><input id="q" type="search" placeholder="Cari file, bucket, atau folder"><button id="auth" data-act="auth">Masuk admin</button></header>
+<main>
+<div id="head"></div>
+<div id="tools"><select id="sort"><option value="date">Terbaru</option><option value="name">Nama</option><option value="size">Ukuran</option></select>
+<select id="type"><option value="">Semua jenis</option><option>pdf</option><option>docx</option><option>xlsx</option><option>jpg</option><option>jpeg</option><option>png</option></select>
+<button data-act="layout">Grid / List</button></div>
+<div id="drop" class="admin"></div><input id="pick" type="file" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png">
+<div id="progress"></div><div id="content">Memuat…</div>
+</main></div>
+<dialog id="info"></dialog>
+<dialog id="login"><form method="dialog"><h3>Masuk admin</h3><input id="email" type="email" placeholder="Email" required><input id="pass" type="password" placeholder="Password" required><button class="primary" value="ok">Masuk</button><button value="x" formnovalidate>Batal</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/app.js"></script>
+</body></html>
